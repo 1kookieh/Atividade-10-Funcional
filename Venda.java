@@ -46,8 +46,7 @@ public class Venda {
 
     @Override
     public String toString() {
-        return produto + " | " + categoria + " | qtd: " + quantidade +
-               " | preço: " + precoUnitario + " | vendedor: " + vendedor +
-               " | total: " + getTotal();
+        return String.format("%s | %s | qtd: %d | preço: R$ %.2f | vendedor: %s | total: R$ %.2f",
+                             produto, categoria, quantidade, precoUnitario, vendedor, getTotal());
     }
 }

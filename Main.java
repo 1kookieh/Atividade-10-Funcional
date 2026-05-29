@@ -8,8 +8,8 @@ import java.util.stream.Collectors;
 
 /**
  * Análise de vendas semanal em duas abordagens:
- * Parte 1 — programação imperativa (laços, acumuladores e estruturas auxiliares);
- * Parte 2 — programação funcional com a API de Streams do Java.
+ * Parte 1 - programação imperativa (laços, acumuladores e estruturas auxiliares);
+ * Parte 2 - programação funcional com a API de Streams do Java.
  */
 public class Main {
 
@@ -27,7 +27,7 @@ public class Main {
             new Venda("Chinelo Infantil", "Calçados", 9, 29.90, "Carlos")
         );
 
-        exibirResultados("PARTE 1 — SOLUÇÃO IMPERATIVA",
+        exibirResultados("PARTE 1 - SOLUÇÃO IMPERATIVA",
             filtrarRoupasImperativo(vendas),
             calcularFaturamentoImperativo(vendas),
             vendasAcimaDe200Imperativo(vendas),
@@ -36,7 +36,7 @@ public class Main {
             maiorVendaImperativo(vendas),
             ordenarPorTotalImperativo(vendas));
 
-        exibirResultados("PARTE 2 — SOLUÇÃO FUNCIONAL",
+        exibirResultados("PARTE 2 - SOLUÇÃO FUNCIONAL",
             filtrarRoupasFuncional(vendas),
             calcularFaturamentoFuncional(vendas),
             vendasAcimaDe200Funcional(vendas),
@@ -80,7 +80,7 @@ public class Main {
     }
 
     // =============================================================
-    //  Parte 1 — Implementação imperativa
+    //  Parte 1 - Implementação imperativa
     // =============================================================
 
     /** Retorna apenas as vendas da categoria "Roupas". */
@@ -160,7 +160,7 @@ public class Main {
     }
 
     // =============================================================
-    //  Parte 2 — Implementação funcional (Streams)
+    //  Parte 2 - Implementação funcional (Streams)
     // =============================================================
 
     /** Mantém no fluxo apenas as vendas da categoria "Roupas". */
